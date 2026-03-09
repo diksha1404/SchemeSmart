@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Scheme Smart</title>
+<link rel="stylesheet" href="/css/style1.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+<div class="logo">🚀 Scheme Smart</div>
+
+<div class="nav-links">
+<a href="/">Home</a>
+<a href="/login">Login</a>
+<a href="/signup">Signup</a>
+</div>
+</nav>
+
+<div class="main-container">
+
+<div class="card">
+
+<h1>Find Best Government Schemes</h1>
+<p class="subtitle">Enter your details to get personalized scheme recommendations</p>
+
+<form id="schemeForm">
+
+<input type="number" id="age" placeholder="Enter Age" required>
+
+<select id="gender">
+<option value="male">Male</option>
+<option value="female">Female</option>
+</select>
+
+<select id="caste">
+<option value="general">General</option>
+<option value="obc">OBC</option>
+<option value="sc">SC</option>
+<option value="st">ST</option>
+</select>
+
+<input type="text" id="occupation" placeholder="Occupation">
+
+<input type="number" id="income" placeholder="Annual Income">
+
+<select id="disability">
+<option value="false">No Disability</option>
+<option value="true">Disabled</option>
+</select>
+
+<button type="submit">🔍 Find Schemes</button>
+
+</form>
+
+<div id="results"></div>
+
+</div>
+
+</div>
+
+<script src="/js/app1.js"></script>
+
+</body>
+</html>
